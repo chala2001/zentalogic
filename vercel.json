@@ -31,14 +31,14 @@
   ],
   "redirects": [
     {
-      "source": "/:path*",
+      "source": "/(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.zentalogic.com"
         }
       ],
-      "destination": "https://zentalogic.com/:path*",
+      "destination": "https://zentalogic.com/$1",
       "permanent": true
     }
   ]
