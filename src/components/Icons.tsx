@@ -1,14 +1,5 @@
 type IconProps = { size?: number }
 
-export function Mark({ size = 34 }: IconProps) {
-  return (
-    <svg className="mark" width={size} height={size} viewBox="0 0 48 48" aria-hidden="true">
-      <path d="M6 7h36L29.500 21H6z" />
-      <path className="mark-b" d="M42 41H6l12.500-14H42z" />
-    </svg>
-  )
-}
-
 export function WhatsAppIcon({ size = 20 }: IconProps) {
   return (
     <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">

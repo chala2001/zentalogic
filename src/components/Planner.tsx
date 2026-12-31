@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { PHONE, whatsapp } from '../config'
-import { Mark, WhatsAppIcon } from './Icons'
+import { WhatsAppIcon } from './Icons'
+import { Mark } from './Logo'
 import Reveal from './Reveal'
 
 const kinds: Record<string, string[]> = {

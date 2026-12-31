@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { answer, greeting, type Reply } from '../assistant'
 import { whatsapp } from '../config'
-import { Icon, Mark, WhatsAppIcon } from './Icons'
+import { Icon, WhatsAppIcon } from './Icons'
+import { Mark } from './Logo'
 
 type Line = { from: 'us' | 'you'; text: string; handoff?: string }
 

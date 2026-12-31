@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { whatsapp } from '../config'
-import { Icon, Mark } from './Icons'
+import { Icon } from './Icons'
+import { Logo } from './Logo'
 
 const links = [
   { href: '#products', label: 'Products' },
@@ -30,8 +31,7 @@ export default function Header() {
   return (
     <header className={`site-head ${solid ? 'solid' : ''} ${open ? 'open' : ''}`}>
       <a className="brand" href="#main" aria-label="Zentalogic home" onClick={() => setOpen(false)}>
-        <Mark />
-        Zentalogic
+        <Logo />
       </a>
       <nav id="site-nav" aria-label="Main">
         {links.map((link) => (

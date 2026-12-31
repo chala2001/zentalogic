@@ -1,5 +1,6 @@
 import { PHONE, whatsapp } from '../config'
-import { Mark, WhatsAppIcon } from './Icons'
+import { WhatsAppIcon } from './Icons'
+import { Logo } from './Logo'
 
 export default function Footer() {
   return (
@@ -12,8 +13,7 @@ export default function Footer() {
         </a>
       </div>
       <div className="wordmark" aria-hidden="true">
-        <Mark />
-        <span>Zentalogic</span>
+        <Logo />
       </div>
       <div className="foot-end">
         <span>© {new Date().getFullYear()} Zentalogic, Sri Lanka</span>
