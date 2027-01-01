@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { PHONE, whatsapp } from '../config'
+import { whatsapp } from '../config'
 import { WhatsAppIcon } from './Icons'
 import { Mark } from './Logo'
 import Reveal from './Reveal'
@@ -78,7 +78,7 @@ export default function Planner() {
             <Mark size={26} />
             <span>
               <b>Zentalogic</b>
-              <small>{PHONE}</small>
+              <small>WhatsApp chat</small>
             </span>
           </div>
           <div className="phone-body">

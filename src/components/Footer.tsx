@@ -1,4 +1,4 @@
-import { PHONE, whatsapp } from '../config'
+import { whatsapp } from '../config'
 import { WhatsAppIcon } from './Icons'
 import { Logo } from './Logo'
 
@@ -9,7 +9,7 @@ export default function Footer() {
         <h2>Have something in mind?</h2>
         <a className="btn light" href={whatsapp()} target="_blank" rel="noreferrer">
           <WhatsAppIcon />
-          {PHONE}
+          Chat on WhatsApp
         </a>
       </div>
       <div className="wordmark" aria-hidden="true">

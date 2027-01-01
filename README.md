@@ -9,7 +9,7 @@ npm run dev
 
 `npm run build` writes the static site to `dist`.
 
-- Phone number: `src/config.ts`
+- WhatsApp number: `src/config.ts`
 - FAQ: `src/answers.ts`
 - Chat assistant: `src/assistant.ts`
 - Product demos: `src/demos`
