@@ -1,4 +1,5 @@
 import Assistant from './components/Assistant'
+import Engineering from './components/Engineering'
 import Faq from './components/Faq'
 import Footer from './components/Footer'
 import Header from './components/Header'
@@ -21,6 +22,7 @@ export default function App() {
         <Work />
         <Services />
         <Standards />
+        <Engineering />
         <Process />
         <Planner />
         <Faq />

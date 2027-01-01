@@ -21,6 +21,7 @@ export default function Footer() {
           <a href="#products">Products</a>
           <a href="#work">Work</a>
           <a href="#services">Services</a>
+          <a href="#engineering">Engineering</a>
           <a href="#process">Process</a>
           <a href="#start">Start a project</a>
         </nav>
