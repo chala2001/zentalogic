@@ -12,11 +12,11 @@ const stages = [
 const practices = [
   { name: 'Automated tests', line: 'Backend tests run on a real database.' },
   { name: 'Safe data changes', line: 'Migrations are tested before release.' },
-  { name: 'Protected secrets', line: 'Keys never live in the code.' },
+  { name: 'Secure architecture', line: 'Encrypted traffic, encrypted secrets and private sessions.' },
 ]
 const upcoming = [
-  { name: 'ShipZ', line: 'Our own platform to build, deploy and watch every product in one place.' },
-  { name: 'Terraform on AWS', line: 'Infrastructure as code, for products that need to scale.' },
+  { name: 'ShipZ', line: 'Our CI/CD pipeline generator and observability platform, for every product we run.' },
+  { name: 'Terraform on AWS', line: 'Infrastructure as code (IaC), for products that need to scale.' },
 ]
 const testStage = 1
 
