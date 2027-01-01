@@ -8,6 +8,7 @@ import Process from './components/Process'
 import Products from './components/Products'
 import Services from './components/Services'
 import Standards from './components/Standards'
+import Work from './components/Work'
 
 export default function App() {
   return (
@@ -17,6 +18,7 @@ export default function App() {
       <main id="main">
         <Hero />
         <Products />
+        <Work />
         <Services />
         <Standards />
         <Process />
